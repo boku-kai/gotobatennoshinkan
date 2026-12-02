@@ -1,0 +1,31 @@
+{
+ "id": "w156",
+ "repo": "gotobatennoshinkan",
+ "repository": "https://github.com/boku-kai/gotobatennoshinkan",
+ "title": "後鳥羽天皇宸翰",
+ "writer": "後鳥羽天皇",
+ "script": "",
+ "era": "鎌倉",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Go-Toba_testament.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Go-Toba_testament.jpg",
+   "width": 300,
+   "height": 153,
+   "license": "Public domain",
+   "artist": "Go-Toba",
+   "credit": "Shimamoto town",
+   "description": "Will and Testament of Emperor Go-Toba with Handprint (後鳥羽天皇宸翰御手印置文, Go-Toba-tennō shinkan gotein okibumi). Hanging scroll, located at Minase Shrine, Shimamoto, Osaka Prefecture, Japan. The item has been designated as National Treasure of Japan in the category ancient documents.",
+   "date": "1239-02-09"
+  }
+ ],
+ "books": []
+}
