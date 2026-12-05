@@ -27,5 +27,31 @@
    "date": "1239-02-09"
   }
  ],
- "books": []
+ "books": [
+  {
+   "dir": "ndl/1138896",
+   "title": "大阪府史蹟名勝天然記念物調査報告書.第11輯 水無瀨神宮文書",
+   "year": 1940,
+   "source": "https://dl.ndl.go.jp/pid/1138896",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1138896/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1138896/images/025.jpg",
+     "thumb": "ndl/1138896/thumbs/025.jpg",
+     "frame": 25,
+     "original": "https://dl.ndl.go.jp/api/iiif/1138896/R0000025",
+     "width": 3881,
+     "height": 2546,
+     "rect": [
+      740,
+      870,
+      2480,
+      920
+     ]
+    }
+   ]
+  }
+ ]
 }
